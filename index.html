@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smriti | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of a fresher passionate about Web Development and Data Science."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <div class="logo">Smriti<span>.</span></div>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+         <a
+  href="https://drive.google.com/file/d/1733Z5QdnmYvQdJpaV1iUNQRFPGvufHp5/view?usp=sharing"
+  class="btn btn-ghost btn-small"
+  target="_blank"
+>
+  View Résumé
+</a>
+
+          <button class="btn btn-outline icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+            ☾
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero" data-animate="fade-up">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="hero-kicker">CS Engineer • Web & Data Enthusiast</p>
+            <h1>
+              Hi, I'm
+              <span class="highlighted-name">Smriti</span>
+            </h1>
+            <p class="hero-subtitle">
+              I’m a Computer Science Engineering student passionate about turning data
+              into meaningful insights and crafting intuitive digital experiences at the
+              intersection of data science, UI/UX, and web development.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-ghost">Contact Me</a>
+              <a
+                href="https://drive.google.com/file/d/1733Z5QdnmYvQdJpaV1iUNQRFPGvufHp5/view?usp=sharing"
+                class="btn btn-outline"
+                download="Smriti_Shete_Resume.pdf"
+                >Download</a
+              >
+            </div>
+            <div class="hero-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Python</span>
+              <span>SQL</span>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <figure class="hero-portrait">
+              <img
+                src="https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=600&q=80"
+                alt="Workspace desk with laptop and design sketches"
+                loading="lazy"
+              />
+              <figcaption>Curious mind, clean interfaces.</figcaption>
+            </figure>
+            <div class="hero-avatar">
+              <span>SM</span>
+            </div>
+            <div class="hero-card-body">
+              <p class="hero-role">Data Science • Web Development</p>
+              <div class="hero-meta">
+                <div>
+                  <h3>Focus</h3>
+                  <p>Data analytics, fintech ideas, full-stack experiments</p>
+                </div>
+                <div>
+                  <h3>Location</h3>
+                  <p>Open to Hybrid and in office (Banglore, India) roles
+                  </p>
+                </div>
+              </div>
+              <div class="hero-pill-row">
+                <span class="pill">Frontend</span>
+                <span class="pill">Data Viz</span>
+                <span class="pill">Product Thinking</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section" data-animate="fade-up">
+        <div class="container section-inner">
+          <div class="section-header">
+            <h2>About Me</h2>
+            <p>Where data storytelling meets thoughtful interfaces.</p>
+          </div>
+          <div class="about-grid">
+            <div>
+              <p>
+                Hi, I’m Smriti — a Computer Science Engineering student who loves working
+                where data science and web development overlap. I build tools that
+                translate raw information into clear visuals and meaningful decisions.
+              </p>
+              <p>
+                Recent experiments include an EEG Signal Comparator and a Digital Footprint
+                Visualizer, combining analytical pipelines with clean user experiences. I’m
+                actively exploring data analytics, fintech applications, and full-stack
+                development, always eager to learn new technologies and craft impactful,
+                human-centered solutions.
+              </p>
+            </div>
+            <div class="about-facts">
+              <div class="card">
+                <h3>Snapshot</h3>
+                <ul class="stats-list">
+                  <li>
+                    <span class="stats-label">CGPA</span>
+                    <span class="stats-value">9.37 / 10</span>
+                  </li>
+                  <li>
+                    <span class="stats-label">Graduation</span>
+                    <span class="stats-value">2026 (B.E. CSE)</span>
+                  </li>
+                  <li>
+                    <span class="stats-label">Internship</span>
+                    <span class="stats-value">Web Dev @ Ultimez</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="card">
+                <h3>What I’m Looking For</h3>
+                <p>
+                  Internships and entry-level roles where I can combine frontend
+                  development, data visualization, and problem‑solving to build
+                  user‑centric products.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="section section-alt" data-animate="fade-up">
+        <div class="container section-inner">
+          <div class="section-header">
+            <h2>Experience & Education</h2>
+            <p>A quick timeline of where I’ve applied my skills.</p>
+          </div>
+
+          <div class="timeline-grid">
+            <div class="timeline-column">
+              <h3 class="timeline-heading">Experience</h3>
+              <div class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="pill pill-soft">July 2025 – Sept 2025</span>
+                  <span class="timeline-location">Ultimez Technologies</span>
+                </div>
+                <h4>Web Development Intern</h4>
+                <ul>
+                  <li>Developed employee onboarding modules with clean, responsive UIs.</li>
+                  <li>Built CRUD dashboards and automated reports for HR decision‑making.</li>
+                  <li>Collaborated with cross‑functional teams to refine requirements.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-column">
+              <h3 class="timeline-heading">Education</h3>
+              <div class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="pill pill-soft">2022 – 2026</span>
+                  <span class="timeline-location">SDM College of Engineering</span>
+                </div>
+                <h4>B.E. Computer Science & Engineering</h4>
+                <p>CGPA: 9.37 (as of 6th semester)</p>
+                <ul>
+                  <li>Strong foundation in data structures, algorithms, and DBMS.</li>
+                  <li>Coursework across data science, web technologies, and software design.</li>
+                </ul>
+              </div>
+              <div class="timeline-card timeline-card--secondary">
+                <h4>Highlights</h4>
+                <ul>
+                  <li>Infosys Springboard – Object‑oriented Analysis & Design.</li>
+                  <li>Data Analytics Job Simulation – Certificate of Completion </li>
+                  <li>Career Essentials in Data Analysis – LinkedIn & Microsoft.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section section-alt" data-animate="fade-up">
+        <div class="container section-inner">
+          <div class="section-header">
+            <h2>Skills</h2>
+            <p>
+              Technologies and tools I’ve been working with in web development and
+              data science.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="card">
+              <h3>Web Development</h3>
+              <ul class="pill-list">
+                <li>HTML</li>
+                <li>CSS, Bootstrap, Tailwind CSS</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+                <li>Python, Flask</li>
+                <li>Python libraries (Pandas, NumPy, Matplotlib)</li>
+                <li>Git & GitHub</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Data Science</h3>
+              <ul class="pill-list">
+                <li>Python (Pandas, NumPy)</li>
+                <li>Data Cleaning & Analysis</li>
+                <li>Matplotlib / Seaborn</li>
+                <li>Basic Statistics</li>
+                <li>SQL Queries</li>
+                <li>Jupyter Notebook</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Core Strengths</h3>
+              <ul class="pill-list">
+                <li>Problem Solving</li>
+                <li>Logical Thinking</li>
+                <li>Communication</li>
+                <li>Fast Learner</li>
+                <li>Team Collaboration</li>
+                <li>Attention to Detail</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section" data-animate="fade-up">
+        <div class="container section-inner">
+          <div class="section-header">
+            <h2>Projects</h2>
+            <p>
+              Projects that blend analytical pipelines with clean, user-focused
+              interfaces. More at
+              <a href="https://github.com/Smrii12" target="_blank" rel="noreferrer"
+                >github.com/Smrii12</a
+              >.
+            </p>
+          </div>
+
+          <div class="projects-slider" aria-label="Projects carousel">
+            <div class="projects-track">
+              <article class="card project-card">
+                <figure class="project-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=900&q=80"
+                    alt="Data dashboard visualization on a laptop screen"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project-tag">Data • UI</div>
+                <h3>EEG Signal Comparator</h3>
+                <p>
+                  Compares EEG sessions, highlights signal deviations, and presents results
+                  through approachable visual summaries for researchers and students.
+                </p>
+                <ul class="project-meta">
+                  <li>Python</li>
+                  <li>Plotly</li>
+                  <li>Dash</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/Smrii12/EEG-Dashboard" target="_blank" rel="noreferrer"
+                    >Source Code</a
+                  >
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-outline view-project"
+                  data-title="EEG Signal Comparator"
+                  data-start="Jan 2025"
+                  data-end="Mar 2025"
+                  data-tech="Python, Plotly, Dash"
+                  data-summary="Built a comparison pipeline for EEG recordings, normalized signal inputs, and surfaced anomalies via interactive dashboards for student researchers."
+                  data-learning="Strengthened signal-processing fundamentals and learned how to translate complex biomedical data into clear visuals."
+                  data-live="https://your-live-link.com/eeg"
+                >
+                  View Case Study
+                </button>
+              </article>
+
+              <article class="card project-card">
+                <figure class="project-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80"
+                    alt="Data visualizations and analytics charts"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project-tag">Data Visualization</div>
+                <h3>Data Visualizer</h3>
+                <p>
+                  Data Visualizer is an interactive web-based tool designed to help users upload their datasets (CSV, Excel) and create a variety of customizable visualizations quickly and easily. The project aims to provide a user-friendly interface that supports multiple chart types including bar charts, line charts, scatter plots, pie charts, histograms, and more.
+                </p>
+                <ul class="project-meta">
+                  <li>JavaScript</li>
+                  <li>Web Development</li>
+                  <li>Data Visualization</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/Smrii12/Data-Visualizer" target="_blank" rel="noreferrer"
+                    >Source Code</a
+                  >
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-outline view-project"
+                  data-title="Digital Footprint Visualizer"
+                  data-start="Oct 2024"
+                  data-end="Dec 2024"
+                  data-tech="JavaScript, REST APIs, Data Visualization"
+                  data-summary="Aggregated social and browsing touchpoints, clustered interaction patterns, and let users explore their digital impact with interactive charts."
+                  data-learning="Improved API design skills and sharpened UX instincts for presenting dense datasets without overwhelming users."
+                  data-live="https://your-live-link.com/digital-footprint"
+                >
+                  View Case Study
+                </button>
+              </article>
+
+              <article class="card project-card">
+                <figure class="project-media">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1721762724716-de2bb07393a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Table with book and pen"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project-tag">Web Development</div>
+                <h3>Quick Notes</h3>
+                <p>
+                  This is "Happy Notes" — a lightweight, client-side notes web app designed for fast note-taking and easy browsing. Notes are represented as colorful cards with features like pinning, starring, searching, and grouping by year/month. Data is stored locally in the browser using localStorage, making the app simple to run without a server.
+                </p>
+                <ul class="project-meta">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/Smrii12/QuickNotes.git"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Source Code</a
+                  >
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-outline view-project"
+                  data-title="Student Assessment Toolkit"
+                  data-start="May 2024"
+                  data-end="Jul 2024"
+                  data-tech="HTML, CSS, JavaScript"
+                  data-summary="Designed a responsive dashboard that helps educators record assessments, visualize performance trends, and deliver timely feedback."
+                  data-learning="Learned how to translate educator interviews into UX requirements and build reusable UI components without heavy frameworks."
+                  data-live="https://your-live-link.com/assessment"
+                >
+                  View Case Study
+                </button>
+              </article>
+
+              <article class="card project-card">
+                <figure class="project-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+                    alt="Developer coding on laptop with notes"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project-tag">Web Development</div>
+                <h3>Student Assessment Toolkit</h3>
+                <p>
+                  A responsive web app that helps educators manage assessments, visualize
+                  performance trends, and keep feedback loops clear for students.
+                </p>
+                <ul class="project-meta">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/Smrii12/Student-assessment-tool"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Source Code</a
+                  >
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-outline view-project"
+                  data-title="Student Assessment Toolkit"
+                  data-start="May 2024"
+                  data-end="Jul 2024"
+                  data-tech="HTML, CSS, JavaScript"
+                  data-summary="Designed a responsive dashboard that helps educators record assessments, visualize performance trends, and deliver timely feedback."
+                  data-learning="Learned how to translate educator interviews into UX requirements and build reusable UI components without heavy frameworks."
+                  data-live="https://your-live-link.com/assessment"
+                >
+                  View Case Study
+                </button>
+              </article>
+            </div>
+            <button class="slider-btn slider-btn--prev" aria-label="Previous slide">‹</button>
+            <button class="slider-btn slider-btn--next" aria-label="Next slide">›</button>
+            <div class="slider-dots" role="tablist" aria-label="Project slide indicators"></div>
+          </div>
+          
+          <!-- Certifications Section -->
+          <section id="certifications" class="section" data-animate="fade-up">
+            <div class="container section-inner">
+              <div class="section-header">
+                <h2>Certifications</h2>
+                <p>Selected certificates — click an image to open its Drive copy. Use the box below to add your Drive links.</p>
+              </div>
+
+              <div class="certs-slider" aria-label="Certificates carousel">
+                <div class="certs-track">
+                  <article class="card cert-card">
+                    <figure class="cert-media">
+                     <a href="https://drive.google.com/file/d/18eHp0YKMhMuZSBjsu862ShTnRgwWpKrW/view?usp=sharing"><img src="Career_essential.png" /></a>
+                    </figure>
+                    <h3>Microsoft and LinkedIn</h3>
+                    <p class="cert-sub">Career Essentials in Data Analysis</p>
+                  </article>
+
+                  <article class="card cert-card">
+                    <figure class="cert-media">
+                     <a href="https://drive.google.com/file/d/1isVvywJ91DcfbHS0RxEjmYAb_q4PWXEq/view?usp=sharing"><img src="Deloitte_JS.png" /></a>
+                    </figure>
+                    <h3>Deloitte</h3>
+                    <p class="cert-sub">Data Analytics Job Simulation</p>
+                  </article>
+
+                  <article class="card cert-card">
+                    <figure class="cert-media">
+                     <a href="https://drive.google.com/file/d/1TxCxWrw_WSMe3-w6P_NoVl0Dp7lbP4gq/view?usp=sharing"><img src="Info_ultimez.png" /></a>
+                    </figure>
+                    <h3>Info Ultimez</h3>
+                    <p class="cert-sub">Internship</p>
+                  </article>
+
+                  <article class="card cert-card">
+                    <figure class="cert-media">
+                     <a href="https://drive.google.com/file/d/19gA0hDs5ZgQb_4EaqMPSOS-jM-l1FD3c/view?usp=sharing"><img src="robowaves_internship.png" /></a>
+                    </figure>
+                    <h3>RoboWaves</h3>
+                    <p class="cert-sub">Internship</p>
+                  </article>
+
+                  <article class="card cert-card">
+                    <figure class="cert-media">
+                     <a href="https://drive.google.com/file/d/1WXQQu18CIe2guxwza5wxGKVTLU0WUvxL/view?usp=sharing"><img src="Inf_Software_Design_oop.png" /></a>
+                    </figure>
+                    <h3>Infosys</h3>
+                    <p class="cert-sub">Software Design and OOP</p>
+                  </article>
+
+                  <article class="card cert-card">
+                    <figure class="cert-media">
+                     <a href="https://drive.google.com/file/d/1i8bHbJguQ_KvNBFV7yvBQTAmWH7kJcGD/view?usp=sharing"><img src="smriti r - Python.png" /></a>
+                    </figure>
+                    <h3>Kaggle Badge</h3>
+                    <p class="cert-sub">Kaggle Python Course</p>
+                  </article>
+
+                  <article class="card cert-card">
+                    <figure class="cert-media">
+                     <a href="https://drive.google.com/file/d/1Kd_wTisZk_bR8Mil4l2aABs7Afj_3DOM/view?usp=sharing"><img src="Big_data.png" /></a>
+                    </figure>
+                    <h3>Mind Luster</h3>
+                    <p class="cert-sub">Big Data Analytics for beginners</p>
+                  </article>
+                </div>
+
+                <button class="cert-btn cert-btn--prev" aria-label="Previous certificate">‹</button>
+                <button class="cert-btn cert-btn--next" aria-label="Next certificate">›</button>
+                <div class="cert-dots" role="tablist" aria-label="Certificate slide indicators"></div>
+              </div>
+
+              <!-- <form id="cert-link-form" class="card cert-link-form" aria-label="Certificate drive link editor">
+                <label for="cert-select">Certificate</label>
+                <select id="cert-select">
+                  <option value="infosys">Infosys Springboard</option>
+                  <option value="analytics">Data Analytics Job Simulation</option>
+                  <option value="career">Career Essentials in Data Analysis</option>
+                </select>
+
+                <label for="cert-link">Drive link</label>
+                <input id="cert-link" type="url" placeholder="https://drive.google.com/your-file" />
+
+                <div style="display:flex;gap:0.5rem;margin-top:0.5rem;">
+                  <button type="button" id="cert-save" class="btn btn-primary">Save Link</button>
+                  <button type="button" id="cert-clear" class="btn btn-outline">Clear</button>
+                </div>
+                <p class="form-note">Links are saved locally in your browser; update them anytime. Click a certificate to open the saved Drive link.</p>
+              </form> -->
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section section-alt">
+        <div class="container section-inner">
+          <div class="section-header">
+            <h2>Contact</h2>
+            <p>
+              Feel free to reach out for internships, entry-level roles, or
+              collaborations.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="card contact-card">
+              <h3>Contact Details</h3>
+              <ul class="contact-list">
+                <li>
+                  <span>Email:</span>
+                  <a href="mailto:rsmriti1203@gmail.com">rsmriti1203@gmail.com</a><br>
+                  <a href="mailto:smritishet04@gmail.com">smritishet04@gmail.com</a>
+                </li>
+                <li>
+                  <span>LinkedIn:</span>
+                  <a
+                    href="https://www.linkedin.com/in/smriti-shet-5323b92a6/"
+                    target="_blank"
+                    rel="noreferrer"
+                    >linkedin.com/in/smriti-shet-5323b92a6</a
+                  >
+                </li>
+                <li>
+                  <span>GitHub:</span>
+                  <a href="https://github.com/Smrii12" target="_blank" rel="noreferrer"
+                    >github.com/Smrii12</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <form
+              class="card contact-form"
+              id="contact-form"
+              action="https://formsubmit.co/smritishet04@gmail.com"
+              method="POST"
+            >
+              <h3>Send a Message</h3>
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="text" name="_honey" style="display: none" />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://smriti-portfolio-success.example.com/thanks.html"
+              />
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p class="form-note" id="form-note">
+                Powered by FormSubmit — you’ll see a confirmation tab after the email is sent.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="project-modal" id="project-modal" aria-hidden="true">
+      <div class="project-modal__overlay" data-close-modal></div>
+      <div class="project-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="project-modal__close" type="button" aria-label="Close project details" data-close-modal>
+          ×
+        </button>
+        <div class="project-modal__content">
+          <p class="project-modal__tag" id="modal-dates"></p>
+          <h3 id="modal-title"></h3>
+          <p id="modal-summary"></p>
+          <div class="project-modal__meta">
+            <div>
+              <h4>Technologies</h4>
+              <p id="modal-tech"></p>
+            </div>
+            <div>
+              <h4>Learning Outcome</h4>
+              <p id="modal-learning"></p>
+            </div>
+          </div>
+          <div class="project-modal__actions">
+            <a href="#" id="modal-live" class="btn btn-primary" target="_blank" rel="noreferrer"
+              >View Live</a
+            >
+            <a href="#" id="modal-code" class="btn btn-outline" target="_blank" rel="noreferrer"
+              >View Source</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Smriti. All rights reserved.</p>
+        <p class="footer-note">Built with HTML, CSS & JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
